@@ -1,6 +1,35 @@
+'use client';
+
+import Github from '@/assets/js/github-icon';
 import './style.scss';
+import Content from '@/app/constants';
+import Linkedin from '@/assets/js/linkedin-icon';
 
 const LandingSection = () => {
+
+    const iconSize = 30;
+
+    const imagePaths = [
+        
+    ];
+
+    const onSocialButtonClick = (medium) => {
+
+        switch (medium) {
+            case 'github':
+                window.open(Content.Landing.github_url);
+                break;
+            case 'linkedin':
+                window.open(Content.Landing.linkedin_url);
+                break;
+            case 'resume':
+                window.open(Content.Landing.resume_url);
+                break;
+            default:
+                break;
+        }
+    }
+
 
     const ui = <section className="section landing-section" id="landing-section">
 
@@ -8,22 +37,21 @@ const LandingSection = () => {
 
             <div className="section-content landing-left">
 
-                <h1 className="hero-title">Welcome to the landing page</h1>
+                <h1 className="hero-title">{Content.Landing.hero_title}</h1>
                 <h1 className="hero-subtitle">
-                    <span className="hero-subtitle-highlight">Web Developer</span> | <span className="hero-subtitle-highlight">Designer</span> | <span className="hero-subtitle-highlight">Freelancer</span>
+                    <span>{Content.Landing.hero_subtitle}</span>
                 </h1>
                 <p className="hero-description">
-                    Hi, I&apos;m a web developer and this is my personal website. I&apos;m currently working on a few projects and I&apos;m also available for hire.
-                    If you have any questions or would like to get in touch, please feel free to contact me. Thanks for visiting!
+                    {Content.Landing.hero_description}
                 </p>
                 <div className="section-actions">
 
-                    <button className="button">
-                        Github
+                    <button className="button text-button" title='github.com' onClick={() => onSocialButtonClick('github')}>
+                        <span><Github size={iconSize} /></span>
                     </button>
 
-                    <button className="button">
-                        LinkedIn
+                    <button className="button text-button" title='linkedin.com' onClick={() => onSocialButtonClick('linkedin')}>
+                        <span><Linkedin size={iconSize} /></span>
                     </button>
 
                 </div>
@@ -32,7 +60,7 @@ const LandingSection = () => {
 
             <div className="section-content landing-right">
 
-                <h2 className="section-title">About Me</h2>
+                <img className="hero-image" src={Content.Landing.hero_image} alt="hero" />
 
             </div>
 
