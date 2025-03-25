@@ -1,12 +1,16 @@
 
-
+import LandingSection from '@/components/landing-section';
+import './page.scss';
+import BrandsSection from '@/components/brands-section';
 
 const Landing = () => {
 
     const ui = <>
-        <div className="container">
-            Welcome to the landing page
-        </div>
+
+        <LandingSection />
+
+        <BrandsSection />
+
     </>
 
     return ui;
