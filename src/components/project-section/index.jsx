@@ -37,6 +37,7 @@ const ProjectSection = () => {
                         </div>
 
                         <div className="card-footer project-card-footer">
+                            {/* <a href={project.url} target='_blank' className="project-card-link">View On Github</a> */}
                             <a href={`javascript:window.open('https://github.com/chinnambhrt)`} target='_blank' className="project-card-link">View On Github</a>
                         </div>
 

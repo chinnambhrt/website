@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import './normalize.css';
 import './layout.scss'
 import "./globals.scss";
+import Navbar from "@/components/navbar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -38,6 +39,7 @@ export default function RootLayout({ children }) {
 
       </head>
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
+        <Navbar />
         <div className="bxc-container">
           {children}
         </div>
