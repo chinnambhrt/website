@@ -32,6 +32,12 @@ const ProjectSection = () => {
                                     {project.description}
                                 </div>
 
+                                <div className="card-tags project-tags">
+                                    {
+                                        project.tags.map((tag, index) => <span className="tag" key={index}>{tag}</span>)
+                                    }
+                                </div>
+
                             </div>
 
                         </div>

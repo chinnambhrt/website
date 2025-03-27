@@ -1,16 +1,18 @@
 'use client';
 
 import Github from '@/assets/js/github-icon';
+import Image from 'next/image';
 import './style.scss';
 import Content from '@/app/constants';
 import Linkedin from '@/assets/js/linkedin-icon';
+import WorkingIllustration from '../../assets/svg/working-illustration.svg'
 
 const LandingSection = () => {
 
     const iconSize = 30;
 
     const imagePaths = [
-        
+
     ];
 
     const onSocialButtonClick = (medium) => {
@@ -60,7 +62,7 @@ const LandingSection = () => {
 
             <div className="section-content landing-right">
 
-                <img className="hero-image" src={Content.Landing.hero_image} alt="hero" />
+                <Image className="hero-image" src={WorkingIllustration} alt="hero" />
 
             </div>
 
