@@ -3,16 +3,16 @@ section.projects-section {
     div.section-wrapper {
 
         .section-title {
+
             font-size: 1.1rem;
+
             font-weight: 600;
+
             color: #888;
         }
 
         div.section-content {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: start;
-            align-items: center;
+
             padding: 4rem 0;
 
             div.card {
@@ -20,6 +20,8 @@ section.projects-section {
                 max-width: 300px;
 
                 margin: 0px 25px;
+
+                margin-bottom: 25px;
 
                 border-radius: 5px;
 
@@ -47,12 +49,17 @@ section.projects-section {
 
                 div.card-wrapper {
 
+                    width: 100%;
+
                     div.card-header {
+
+                        width: 100%;
 
                         img.card-image {
                             width: 100%;
-                            height: 200px;
+                            // height: 200px;
                             object-fit: cover;
+
                         }
 
                     }
@@ -136,4 +143,41 @@ section.projects-section {
         }
 
     }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    section.projects-section {
+
+        div.section-wrapper {
+
+            div.section-content {
+
+                padding: 2rem 0;
+
+                width: 100%;
+
+                align-items: center;
+
+                justify-content: center;
+
+                div.card {
+                    max-width: 100%;
+                    width: 99%;
+                    margin: 0;
+                    margin-bottom: 2.5rem;
+
+                    &:first-child {
+                        margin: 0;
+                        margin-bottom: 2.5rem;
+                    }
+                }
+
+            }
+
+        }
+
+    }
+
 }

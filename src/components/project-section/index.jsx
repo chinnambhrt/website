@@ -11,15 +11,15 @@ const ProjectSection = () => {
                 Open Source Projects
             </h3>
 
-            <div className="section-content">
+            <div className="section-content flex-wrapper">
 
                 {
-                    Content.Projects.OpenSourceProjects.map((project, index) => <div className="card project-card" key={index}>
+                    Content.Projects.OpenSourceProjects.map((project, index) => <div className="card project-card flex-item" key={index}>
 
                         <div className="card-wrapper">
 
                             <div className="card-header project-card-header">
-                                <img className='header-image' src={project.image || `https://picsum.photos/350/150?random=${index + 1}`} alt="Project" />
+                                <img className='header-image' src={project.image || `https://picsum.photos/650/150?random=${index + 1}`} alt="Project" />
                             </div>
 
                             <div className="card-body">
