@@ -2,15 +2,15 @@
 const Content = {
 
     Site: {
-        title: 'John Doe',
-        description: 'Full Stack Developer',
-        keywords: `Full Stack Developer, Software Engineer, Node.js, React, Angular, Express, MongoDB, MySQL, PostgreSQL, Docker, Kubernetes, AWS, GCP, Azure, CI/CD, DevOps, Agile, Scrum, Kanban, TDD, BDD, DDD, Microservices, Serverless, GraphQL, REST, API, OAuth, JWT, SAML, OpenID, OAuth2, OIDC, RFC, IETF`
+        title: 'Bharath Chinnam',
+        description: 'Developer | Architect | Open Source Enthusiast',
+        keywords: `Full Stack Developer, Software Engineer, Software Architect, Node.js, React, Angular, Express, MongoDB, MySQL, PostgreSQL, Docker, Kubernetes, AWS, GCP, Azure, CI/CD, DevOps, Agile, Scrum, Kanban, TDD, BDD, DDD, Microservices, Serverless, GraphQL, REST, API, OAuth, JWT, SAML, OpenID, OAuth2, OIDC, RFC, IETF`
     },
 
     Landing: {
 
         hero_title: 'Hi, I am Bharath Chinnam',
-        hero_subtitle: 'Developer | Engineer | Open Source Enthusiast',
+        hero_subtitle: 'Developer | Architect | Open Source Enthusiast',
         hero_description: `I'm a seasoned developer with a passion for building digital products.
          I specialize in building robust and scalable enterprise-grade applications using various technologies. 
          I have a strong foundation in computer science and software engineering principles.
