@@ -9,8 +9,8 @@ const Content = {
 
     Landing: {
 
-        hero_title: 'Hi, I am John Doe',
-        hero_subtitle: 'I am a Full Stack Developer',
+        hero_title: 'Hi, I am Bharath Chinnam',
+        hero_subtitle: 'Developer | Engineer | Open Source Enthusiast',
         hero_description: `I'm a seasoned developer with a passion for building digital products.
          I specialize in building robust and scalable enterprise-grade applications using various technologies. 
          I have a strong foundation in computer science and software engineering principles.

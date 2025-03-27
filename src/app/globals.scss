@@ -52,3 +52,45 @@ button.button {
     }
 
 }
+
+
+.flex-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+
+    div.flex-item {
+        flex: 1;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    
+    .flex-wrapper {
+        
+        display: inline-flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        justify-content: center;
+        
+        // width:100%;
+
+        // margin:0 auto;
+
+        .flex-item {
+
+            max-width: auto !important;
+
+            padding: 0;
+
+            width: 100%;
+
+            margin:0 auto;
+
+        }
+    }
+}

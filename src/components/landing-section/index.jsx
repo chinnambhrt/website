@@ -37,7 +37,7 @@ const LandingSection = () => {
 
         <div className="section-wrapper flex-wrapper">
 
-            <div className="section-content landing-left">
+            <div className="section-content flex-item landing-left">
 
                 <h1 className="hero-title">{Content.Landing.hero_title}</h1>
                 <h1 className="hero-subtitle">
@@ -60,9 +60,9 @@ const LandingSection = () => {
 
             </div>
 
-            <div className="section-content landing-right">
+            <div className="section-content flex-item flex-wrapper landing-right">
 
-                <Image className="hero-image" src={WorkingIllustration} alt="hero" />
+                <Image className="hero-image flex-item" src={WorkingIllustration} alt="hero" />
 
             </div>
 

@@ -9,17 +9,31 @@ section.section {
     div.section-wrapper {
 
         width: 68%;
+
         margin: 0 auto;
 
         // border: 1px dashed #999;
 
         padding: 1em 3em;
 
-        &.flex-wrapper {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
     }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    section.section {
+
+
+        padding: 0;
+
+        div.section-wrapper {
+
+            width: 85%;
+
+            padding: 2rem 0;
+
+        }
+    }
+
 }
